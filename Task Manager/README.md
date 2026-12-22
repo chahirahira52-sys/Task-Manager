@@ -1,16 +1,87 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Task Manager
 
-Currently, two official plugins are available:
+## About The Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Task Manager is a task management application built with React.
 
-## React Compiler
+It allows users to create, edit, delete, search, and organize their tasks. Users can also track task progress, set priorities, and view statistics through a dashboard.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Add new tasks.
+- Edit existing tasks.
+- Delete tasks.
+- Change task status (Pending, In Progress, Completed).
+- Set task priority (High, Medium, Low).
+- Search tasks by title.
+- Filter tasks by priority.
+- Validate task inputs.
+- Prevent duplicate task titles.
+- Save tasks in LocalStorage.
+- Keep tasks after refreshing the page.
+- Display dashboard statistics.
+- Show total users and total posts.
+- Calculate average posts per user.
+- Visualize posts per user using a Bar Chart.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Recharts
+- JSONPlaceholder API
+- LocalStorage
+
+## Installation
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/chahirahira52-sys/Task-Manager.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Task-Manager
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## Usage
+
+- Add tasks using the task form.
+- Edit or delete tasks.
+- Change task status and priority.
+- Search for tasks by title.
+- Filter tasks by priority.
+- View task statistics and dashboard charts.
+
+## API
+
+The dashboard uses JSONPlaceholder to fetch sample users and posts.
+
+- Users: https://jsonplaceholder.typicode.com/users
+- Posts: https://jsonplaceholder.typicode.com/posts
+
+## Author
+
+Developed as a React learning project.
